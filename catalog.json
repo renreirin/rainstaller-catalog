@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "catalogId": "rainstaller-core",
+  "catalogName": "Rainstaller Mods",
+  "updatedAt": "2026-12-24T00:00:00Z",
+  "games": [
+    {
+      "id": "gtfo",
+      "name": "GTFO",
+      "detect": {
+        "steamAppId": 493520,
+        "steamFolderName": "GTFO",
+        "executable": "GTFO.exe"
+      }
+    }
+  ],
+  "mods": [
+    {
+      "id": "gtfo-bepinexpack",
+      "gameId": "gtfo",
+      "name": "BepInExPack GTFO",
+      "summary": "BepInEx pack for GTFO with preconfigured Unity Base DLLs",
+      "description": "BepInEx pack for GTFO. Preconfigured and includes Unity Base DLLs.",
+      "author": "BepInEx",
+      "version": "3.2.4",
+      "role": "framework",
+      "tags": ["bepinex", "core"],
+      "download": {
+        "url": "https://ccdn.thunderstore.io/live/repository/packages/BepInEx-BepInExPack_GTFO-3.2.4.zip",
+        "filename": "BepInEx-BepInExPack_GTFO-3.2.4.zip",
+        "size": 34272784,
+        "sha256": "a94a6d7e4e5b7408d2e1418dbb54fe232435471350597673bd46c5bf6d3894de"
+      },
+      "install": {
+        "type": "archive",
+        "targetDir": ".",
+        "stripPrefix": "BepInExPack_GTFO",
+        "preservePaths": ["BepInEx/config/**", "doorstop_config.ini"]
+      }
+    },
+    {
+      "id": "gtfo-lobby-expansion",
+      "gameId": "gtfo",
+      "name": "LobbyExpansion",
+      "summary": "Play GTFO with more players",
+      "description": "Play GTFO with more players.",
+      "author": "Cactus",
+      "version": "1.0.2",
+      "role": "plugin",
+      "tags": ["multiplayer", "lobby"],
+      "requires": ["gtfo-bepinexpack"],
+      "download": {
+        "url": "https://ccdn.thunderstore.io/live/repository/packages/Cactus-LobbyExpansion-1.0.2.zip",
+        "filename": "Cactus-LobbyExpansion-1.0.2.zip",
+        "size": 92074,
+        "sha256": "6aa328e52908c9afdd523cf0e5a7d942311d583a9149f94e106f27bd71a04664"
+      },
+      "install": {
+        "type": "archive",
+        "targetDir": "BepInEx/plugins"
+      }
+    }
+  ]
+}

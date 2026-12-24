@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "catalogId": "rainstaller-core",
   "catalogName": "Rainstaller Mods",
-  "updatedAt": "2026-12-24T09:11:00Z",
+  "updatedAt": "2026-12-24T14:00:00Z",
   "games": [
     {
       "id": "gtfo",
@@ -254,6 +254,225 @@
         "filename": "Dinorush-OptionalNetworkAPI-1.3.4.zip",
         "size": 82310,
         "sha256": "28b9dd48d280b5c8082f128051b4cee80d4be602f054330f0e36e702bcab78cc"
+      },
+      "install": {
+        "type": "archive",
+        "targetDir": "BepInEx/plugins"
+      }
+    },
+    {
+      "id": "gtfo-accurate-crosshair",
+      "gameId": "gtfo",
+      "name": "AccurateCrosshair",
+      "summary": "Calculate crosshair size for guns and improve crosshair behavior",
+      "description": "Automatically calculates crosshair size based on weapon hipfire spread and field of view. Includes config options to disable bloom, adjust change speed, match recoil, and show hidden spread reduction after not shooting for 2s.",
+      "author": "Dinorush",
+      "version": "1.5.1",
+      "role": "plugin",
+      "tags": ["client side", "hud", "qol"],
+      "requires": ["gtfo-bepinexpack"],
+      "download": {
+        "url": "https://ccdn.thunderstore.io/live/repository/packages/Dinorush-AccurateCrosshair-1.5.1.zip",
+        "filename": "Dinorush-AccurateCrosshair-1.5.1.zip",
+        "size": 91172,
+        "sha256": "f9f739c2f24b7ad8f24e36ccf830096b525909f4f1bcb9abd1a1024b3f22be31"
+      },
+      "install": {
+        "type": "archive",
+        "targetDir": "BepInEx/plugins"
+      }
+    },
+    {
+      "id": "gtfo-memory-leak-fix",
+      "gameId": "gtfo",
+      "name": "MemoryLeakFix",
+      "summary": "Fixes bugs related to objects not being cleared when they should",
+      "description": "Fixes memory leaks and cleanup bugs including enemy corpse disappearing effects, shooter bug, sound players, level cleanup callbacks, inefficient IRF rendering, WindVolumeCamera error spam, disinfection station FPS drops, bad packets after swapping melees, and Warden intel on redrops.",
+      "author": "Dinorush",
+      "version": "1.3.10",
+      "role": "plugin",
+      "tags": ["client side", "bugfix", "performance"],
+      "requires": ["gtfo-bepinexpack"],
+      "download": {
+        "url": "https://ccdn.thunderstore.io/live/repository/packages/Dinorush-MemoryLeakFix-1.3.10.zip",
+        "filename": "Dinorush-MemoryLeakFix-1.3.10.zip",
+        "size": 102059,
+        "sha256": "29397ef3d1a0ecbe4966d2c086b7409f231929eddee1bf63d6e9ef6f9726dd53"
+      },
+      "install": {
+        "type": "archive",
+        "targetDir": "BepInEx/plugins"
+      }
+    },
+    {
+      "id": "gtfo-trajectory-lines-when-placing",
+      "gameId": "gtfo",
+      "name": "Trajectory_Lines_When_Placing",
+      "summary": "Show a simple direction line when placing mines or sentry guns",
+      "description": "Show a simple direction line when placing mines or sentry guns to make it easier.",
+      "author": "Localia",
+      "version": "3.0.0",
+      "role": "plugin",
+      "tags": ["client side", "hud", "qol"],
+      "requires": ["gtfo-bepinexpack"],
+      "download": {
+        "url": "https://ccdn.thunderstore.io/live/repository/packages/Localia-Trajectory_Lines_When_Placing-3.0.0.zip",
+        "filename": "Localia-Trajectory_Lines_When_Placing-3.0.0.zip",
+        "size": 83133,
+        "sha256": "0ca987747c4384bba46482e5982518e1889d1759a91cba6fa699efdb43526c6b"
+      },
+      "install": {
+        "type": "archive",
+        "targetDir": "BepInEx/plugins"
+      }
+    },
+    {
+      "id": "gtfo-shoot-in-the-air",
+      "gameId": "gtfo",
+      "name": "GTFO_ShootInTheAir",
+      "summary": "Enables you to shoot while falling or jumping",
+      "description": "A really tiny mod that enables you to shoot while falling/jumping (similar to old QoLFix functionality).",
+      "author": "Fody55",
+      "version": "2.0.1",
+      "role": "plugin",
+      "tags": ["client side", "qol"],
+      "requires": ["gtfo-bepinexpack"],
+      "download": {
+        "url": "https://ccdn.thunderstore.io/live/repository/packages/Fody55-GTFO_ShootInTheAir-2.0.1.zip",
+        "filename": "Fody55-GTFO_ShootInTheAir-2.0.1.zip",
+        "size": 6395,
+        "sha256": "e153638ad2c1b3b2e4d1d3e41a03caa8770e4f5732a9ddaf345a637c74be8182"
+      },
+      "install": {
+        "type": "archive",
+        "targetDir": "BepInEx/plugins"
+      }
+    },
+    {
+      "id": "gtfo-faster-hacking-minigame",
+      "gameId": "gtfo",
+      "name": "FasterHackingMinigame",
+      "summary": "Reduce the delay between TimingGrid hacking stages",
+      "description": "A simple mod that reduces the pause delay before the selector starts moving in the TimingGrid hacking minigame.",
+      "author": "Untilted",
+      "version": "1.0.2",
+      "role": "plugin",
+      "tags": ["client side", "qol"],
+      "requires": ["gtfo-bepinexpack"],
+      "download": {
+        "url": "https://ccdn.thunderstore.io/live/repository/packages/Untilted-FasterHackingMinigame-1.0.2.zip",
+        "filename": "Untilted-FasterHackingMinigame-1.0.2.zip",
+        "size": 113483,
+        "sha256": "e4d8c04cad23ab3f857d3d4ea4e8475fca78e6aea79aacc017cffe1caf508565"
+      },
+      "install": {
+        "type": "archive",
+        "targetDir": "BepInEx/plugins"
+      }
+    },
+    {
+      "id": "gtfo-pierce-bug-fix",
+      "gameId": "gtfo",
+      "name": "PierceBugFix",
+      "summary": "Fixes piercing so shots hit the advertised number of enemies",
+      "description": "Removes the hardcoded 5-hit limit in BulletWeapon.Fire and Shotgun.Fire so piercing shots hit the advertised number of enemies, and stops shotguns from re-evaluating spread on every pierce.",
+      "author": "tru0067",
+      "version": "1.2.2",
+      "role": "plugin",
+      "tags": ["client side", "bugfix"],
+      "requires": ["gtfo-bepinexpack"],
+      "download": {
+        "url": "https://ccdn.thunderstore.io/live/repository/packages/tru0067-PierceBugFix-1.2.2.zip",
+        "filename": "tru0067-PierceBugFix-1.2.2.zip",
+        "size": 178434,
+        "sha256": "67cc4756127570215609399aea0514a27796b7f7ce777def719f390cc07e5af3"
+      },
+      "install": {
+        "type": "archive",
+        "targetDir": "BepInEx/plugins",
+        "stripPrefix": "BepInEx/plugins"
+      }
+    },
+    {
+      "id": "gtfo-teammates-ignore-bullets",
+      "gameId": "gtfo",
+      "name": "TeammatesIgnoreBullets",
+      "summary": "Turn off bullet damage to teammates (they can still hurt you)",
+      "description": "Turn off bullet damage to teammates. Your teammates can still attack you unless they also use this mod.",
+      "author": "Localia",
+      "version": "3.0.0",
+      "role": "plugin",
+      "tags": ["client side", "gameplay", "qol"],
+      "requires": ["gtfo-bepinexpack"],
+      "download": {
+        "url": "https://ccdn.thunderstore.io/live/repository/packages/Localia-TeammatesIgnoreBullets-3.0.0.zip",
+        "filename": "Localia-TeammatesIgnoreBullets-3.0.0.zip",
+        "size": 100433,
+        "sha256": "d788f4178c452e4c16639575967326a94cecab7effd75a1df00ba351145a3ec0"
+      },
+      "install": {
+        "type": "archive",
+        "targetDir": "BepInEx/plugins"
+      }
+    },
+    {
+      "id": "gtfo-better-maps",
+      "gameId": "gtfo",
+      "name": "BetterMaps",
+      "summary": "Reduce blur and remove most inaccessible areas from map",
+      "description": "Flips reversed doors on the map, reduces blur effect, removes most inaccessible areas, and renders important icons (Locker/Terminal) over less important ones (Ladder/Signs).",
+      "author": "GTFOModding",
+      "version": "1.1.0",
+      "role": "plugin",
+      "tags": ["client side", "hud", "qol"],
+      "requires": ["gtfo-bepinexpack"],
+      "download": {
+        "url": "https://ccdn.thunderstore.io/live/repository/packages/GTFOModding-BetterMaps-1.1.0.zip",
+        "filename": "GTFOModding-BetterMaps-1.1.0.zip",
+        "size": 43177,
+        "sha256": "ced1749a60534037cbc0ca1ab9ea68f36e847400048dba742b47ba82a922e8a8"
+      },
+      "install": {
+        "type": "archive",
+        "targetDir": "BepInEx/plugins"
+      }
+    },
+    {
+      "id": "gtfo-brighter-lights",
+      "gameId": "gtfo",
+      "name": "BrighterLights",
+      "summary": "Makes lighting brighter with configurable values and a no-breaking-lights flag",
+      "description": "Makes GTFO lighting brighter. Values can be adjusted in BepInEx/config/BrighterLights.cfg after running once; v1.1.0 adds a no-breaking-lights flag and reduces default spotlight range to reduce flicker/culling.",
+      "version": "1.1.0",
+      "role": "plugin",
+      "tags": ["client side", "visual", "qol"],
+      "requires": ["gtfo-bepinexpack"],
+      "download": {
+        "url": "https://drive.google.com/uc?export=download&id=1F7XvFHTX_SXeobo-rag8Ryy8Zoy9iSmn",
+        "filename": "Brighter Lights-17-1-1-0-1678937420.zip",
+        "size": 82426,
+        "sha256": "e8024c76c2bf0c6951042b7008c101275dab87c969ffce033d579a893da1b0c8"
+      },
+      "install": {
+        "type": "archive",
+        "targetDir": "BepInEx/plugins"
+      }
+    },
+    {
+      "id": "gtfo-skip-intro",
+      "gameId": "gtfo",
+      "name": "SkipIntro",
+      "summary": "Start into the rundown menu faster",
+      "description": "Skips the intro sequence to start into the rundown menu faster.",
+      "version": "1.0.0",
+      "role": "plugin",
+      "tags": ["client side", "qol"],
+      "requires": ["gtfo-bepinexpack"],
+      "download": {
+        "url": "https://drive.google.com/uc?export=download&id=19C8WlKYmLtTMarAb5-PplFsZtTPeJdqb",
+        "filename": "SkipIntro-19-1-0-0-1679049145.zip",
+        "size": 11105,
+        "sha256": "541d8b582c0e2fd287689ad2b18c8e4c3872d3f254b8d604a308064d0aa3ab3d"
       },
       "install": {
         "type": "archive",

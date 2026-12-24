@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "catalogId": "rainstaller-core",
   "catalogName": "Rainstaller Mods",
-  "updatedAt": "2026-12-24T00:00:00Z",
+  "updatedAt": "2026-12-24T09:11:00Z",
   "games": [
     {
       "id": "gtfo",
@@ -47,13 +47,213 @@
       "author": "Cactus",
       "version": "1.0.2",
       "role": "plugin",
-      "tags": ["multiplayer", "lobby"],
+      "tags": ["host & client", "multiplayer", "lobby"],
       "requires": ["gtfo-bepinexpack"],
       "download": {
         "url": "https://ccdn.thunderstore.io/live/repository/packages/Cactus-LobbyExpansion-1.0.2.zip",
         "filename": "Cactus-LobbyExpansion-1.0.2.zip",
         "size": 92074,
         "sha256": "6aa328e52908c9afdd523cf0e5a7d942311d583a9149f94e106f27bd71a04664"
+      },
+      "install": {
+        "type": "archive",
+        "targetDir": "BepInEx/plugins"
+      }
+    },
+    {
+      "id": "gtfo-resource-helper",
+      "gameId": "gtfo",
+      "name": "ResourceHelper",
+      "summary": "Mark all the resources you and your teammates have found; supports ExtraResourceHelper",
+      "description": "Displays the name, capacity, distance, and icon for discovered resources in GTFO, with ExtraResourceHelper support.",
+      "author": "Localia",
+      "version": "3.0.1",
+      "role": "plugin",
+      "tags": ["client side", "hud", "qol"],
+      "requires": ["gtfo-bepinexpack"],
+      "download": {
+        "url": "https://ccdn.thunderstore.io/live/repository/packages/Localia-ResourceHelper-3.0.1.zip",
+        "filename": "Localia-ResourceHelper-3.0.1.zip",
+        "size": 153070,
+        "sha256": "1164fe030b5ba5800073e1f013b7a5f42d7c5046b0571de01640af3a7c812086"
+      },
+      "install": {
+        "type": "archive",
+        "targetDir": "BepInEx/plugins",
+        "stripPrefix": "plugins"
+      }
+    },
+    {
+      "id": "gtfo-packs-helper",
+      "gameId": "gtfo",
+      "name": "PacksHelper",
+      "summary": "Hold LMB to pack yourself and RMB to pack teammates, with improved resource pack HUD info",
+      "description": "Make packing easier in GTFO. Supports holding LMB to pack yourself, RMB to pack teammates, and scales teammate resource info on screen for readability.",
+      "author": "Localia",
+      "version": "3.1.4",
+      "role": "plugin",
+      "tags": ["client side", "hud", "qol"],
+      "requires": ["gtfo-bepinexpack"],
+      "download": {
+        "url": "https://ccdn.thunderstore.io/live/repository/packages/Localia-PacksHelper-3.1.4.zip",
+        "filename": "Localia-PacksHelper-3.1.4.zip",
+        "size": 123572,
+        "sha256": "73cdb262c4050efcccea8e05c5858c8fa870990ac9652bd13cdd552f10a591e2"
+      },
+      "install": {
+        "type": "archive",
+        "targetDir": "BepInEx/plugins"
+      }
+    },
+    {
+      "id": "gtfo-kill-indicator-fix",
+      "gameId": "gtfo",
+      "name": "KillIndicatorFix",
+      "summary": "Makes kill indicators consistent when playing as a client (non-host)",
+      "description": "A client-side mod that tracks recently shot enemies and uses client prediction plus host kill events to display consistent kill markers.",
+      "author": "randomuserhi",
+      "version": "0.2.1",
+      "role": "plugin",
+      "tags": ["client side", "bugfix", "hud"],
+      "requires": ["gtfo-bepinexpack", "gtfo-damage-sync"],
+      "download": {
+        "url": "https://ccdn.thunderstore.io/live/repository/packages/randomuserhi-KillIndicatorFix-0.2.1.zip",
+        "filename": "randomuserhi-KillIndicatorFix-0.2.1.zip",
+        "size": 107501,
+        "sha256": "4a7d9a704bfa7febead017ef6d6ff2cc8b705d9a8b430000bfb7d5edabd3c13a"
+      },
+      "install": {
+        "type": "archive",
+        "targetDir": "BepInEx/plugins",
+        "exclude": ["icon-old.png"]
+      }
+    },
+    {
+      "id": "gtfo-damage-sync",
+      "gameId": "gtfo",
+      "name": "DamageSync",
+      "summary": "Host-only mod that syncs enemy HP with clients",
+      "description": "A host-only mod that syncs enemy HP with clients in GTFO.",
+      "author": "randomuserhi",
+      "version": "0.0.7",
+      "role": "plugin",
+      "tags": ["host", "sync", "core"],
+      "requires": ["gtfo-bepinexpack"],
+      "download": {
+        "url": "https://ccdn.thunderstore.io/live/repository/packages/randomuserhi-DamageSync-0.0.7.zip",
+        "filename": "randomuserhi-DamageSync-0.0.7.zip",
+        "size": 128980,
+        "sha256": "03bf33d3d1d2fd83d5a6f101d4b23bb79c10c61617b8a94fa7b3bd53e51f0913"
+      },
+      "install": {
+        "type": "archive",
+        "targetDir": "BepInEx/plugins"
+      }
+    },
+    {
+      "id": "gtfo-localia-core",
+      "gameId": "gtfo",
+      "name": "LocaliaCore",
+      "summary": "Shared core library required by Localia plugins such as ModList",
+      "description": "Core library for Localia GTFO mods; both sides generally need it installed when using dependent features.",
+      "author": "Localia",
+      "version": "3.0.0",
+      "role": "library",
+      "tags": ["core", "library"],
+      "requires": ["gtfo-bepinexpack"],
+      "download": {
+        "url": "https://ccdn.thunderstore.io/live/repository/packages/Localia-LocaliaCore-3.0.0.zip",
+        "filename": "Localia-LocaliaCore-3.0.0.zip",
+        "size": 118971,
+        "sha256": "7edc59eb04d54e1c08b7d45549617624d7e396e744369b25ab2727d1a89a3f3f"
+      },
+      "install": {
+        "type": "archive",
+        "targetDir": "BepInEx/plugins"
+      }
+    },
+    {
+      "id": "gtfo-mod-list",
+      "gameId": "gtfo",
+      "name": "ModList",
+      "summary": "Shows everyone's mod list and latency in the lobby",
+      "description": "Displays each player's installed mods and latency in the GTFO lobby. Note: requires LocaliaCore on both sides to share mod lists.",
+      "author": "Localia",
+      "version": "3.0.0",
+      "role": "plugin",
+      "tags": ["client side", "qol", "lobby"],
+      "requires": ["gtfo-bepinexpack", "gtfo-localia-core"],
+      "download": {
+        "url": "https://ccdn.thunderstore.io/live/repository/packages/Localia-ModList-3.0.0.zip",
+        "filename": "Localia-ModList-3.0.0.zip",
+        "size": 44994,
+        "sha256": "68c554c8500567acf8f39fdca138ae5743e9faebbb784084e98010b952d19c05"
+      },
+      "install": {
+        "type": "archive",
+        "targetDir": "BepInEx/plugins"
+      }
+    },
+    {
+      "id": "gtfo-enemy-animation-fix",
+      "gameId": "gtfo",
+      "name": "EnemyAnimationFix",
+      "summary": "Fixes several enemy animation, audio, and behavior bugs for clients and hosts",
+      "description": "Addresses enemy animation snapping, corpse melee hits, dead biotracker tags, off-screen footsteps, and various other enemy bugs.",
+      "author": "Dinorush",
+      "version": "1.6.2",
+      "role": "plugin",
+      "tags": ["client side", "bugfix"],
+      "requires": ["gtfo-bepinexpack", "gtfo-optional-network-api"],
+      "download": {
+        "url": "https://ccdn.thunderstore.io/live/repository/packages/Dinorush-EnemyAnimationFix-1.6.2.zip",
+        "filename": "Dinorush-EnemyAnimationFix-1.6.2.zip",
+        "size": 123642,
+        "sha256": "3371d79137ddfe7c4c3f47c4a45c7726a88ff3744f852e8dfca26f0ccc76e142"
+      },
+      "install": {
+        "type": "archive",
+        "targetDir": "BepInEx/plugins"
+      }
+    },
+    {
+      "id": "gtfo-weapon-stat-shower",
+      "gameId": "gtfo",
+      "name": "WeaponStatShower",
+      "summary": "Shows weapon stats and 1-shot kill breakpoints; compatible with WeaponCustomizer",
+      "description": "Displays detailed weapon statistics (damage, clip, reload, precision, stagger, etc.) and calculates 1-shot kill breakpoints per enemy hit zone.",
+      "author": "DacreDOLOLO",
+      "version": "1.4.0",
+      "role": "plugin",
+      "tags": ["client side", "hud", "qol"],
+      "requires": ["gtfo-bepinexpack"],
+      "download": {
+        "url": "https://ccdn.thunderstore.io/live/repository/packages/DacreDOLOLO-WeaponStatShower-1.4.0.zip",
+        "filename": "DacreDOLOLO-WeaponStatShower-1.4.0.zip",
+        "size": 56019,
+        "sha256": "f257412699e65e8c1609f17a765f46708a78d659c3b1ba347f7df2308c78d29e"
+      },
+      "install": {
+        "type": "archive",
+        "targetDir": "BepInEx/plugins"
+      }
+    },
+    {
+      "id": "gtfo-optional-network-api",
+      "gameId": "gtfo",
+      "name": "OptionalNetworkAPI",
+      "summary": "API for plugin developers to write networking for mods that don't require all players to have it",
+      "description": "Library providing optional networking APIs so GTFO plugins can communicate without requiring every player in the lobby to install the mod.",
+      "author": "Dinorush",
+      "version": "1.3.4",
+      "role": "library",
+      "tags": ["core", "library", "networking"],
+      "requires": ["gtfo-bepinexpack"],
+      "download": {
+        "url": "https://ccdn.thunderstore.io/live/repository/packages/Dinorush-OptionalNetworkAPI-1.3.4.zip",
+        "filename": "Dinorush-OptionalNetworkAPI-1.3.4.zip",
+        "size": 82310,
+        "sha256": "28b9dd48d280b5c8082f128051b4cee80d4be602f054330f0e36e702bcab78cc"
       },
       "install": {
         "type": "archive",
